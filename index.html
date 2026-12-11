@@ -1,0 +1,2382 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags -->
+  <title>Poojasri B — Computer Science Portfolio | Rajalakshmi Engineering College</title>
+  <meta name="description" content="Personal portfolio of Poojasri B, B.E. Computer Science and Engineering student at Rajalakshmi Engineering College, Chennai (CGPA 8.97, Class of 2029). Event Associate at GDG on Campus REC.">
+  <meta name="keywords" content="Poojasri B, Computer Science, Rajalakshmi Engineering College, Chennai, GDG on Campus REC, Web Developer, Java, SQL, Portfolio">
+  <meta name="author" content="Poojasri B">
+
+  <!-- Open Graph Tags for Link Previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Poojasri B — Computer Science Portfolio">
+  <meta property="og:description" content="B.E. CSE student at Rajalakshmi Engineering College (CGPA 8.97, Class of 2029). Exploring web development, Java/SQL, and community leadership at GDG on Campus REC.">
+  <meta property="og:image" content="images/furniture_hub.jpg">
+  <!-- REPLACE: Add your deployed portfolio URL in og:url once hosted -->
+  <meta property="og:url" content="https://github.com/pooja250701520">
+
+  <!-- Favicon (Inline SVG Data URI) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 64 64&#39;%3E%3Crect width=&#39;64&#39; height=&#39;64&#39; rx=&#39;14&#39; fill=&#39;%234F46E5&#39;/%3E%3Ctext x=&#39;50%25&#39; y=&#39;54%25&#39; dominant-baseline=&#39;middle&#39; text-anchor=&#39;middle&#39; font-family=&#39;sans-serif&#39; font-weight=&#39;700&#39; font-size=&#39;28&#39; fill=&#39;%23FFFFFF&#39;%3EPB%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Poppins (Headings), Inter (Body), JetBrains Mono (Tags) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- External Stylesheet -->
+  <style>/* ==========================================================================
+   Poojasri B — Personal Portfolio Stylesheet
+   Mobile-first, clean, modern, friendly & techy with Light & Dark themes
+   Colors: Primary Indigo (#4F46E5), Secondary Amber (#F59E0B)
+   Dark Background: #0F1115
+   Fonts: Poppins (Headings), Inter (Body), JetBrains Mono (Tags)
+   ========================================================================== */
+
+/* ---------- CSS Custom Properties (Design Tokens) ---------- */
+:root {
+  /* Brand Colors */
+  --color-primary: #4F46E5;
+  --color-primary-hover: #4338CA;
+  --color-primary-soft: rgba(79, 70, 229, 0.1);
+  --color-secondary: #F59E0B;
+  --color-secondary-text: #B45309;
+  --color-secondary-soft: rgba(245, 158, 11, 0.14);
+
+  /* Google 4-Color Accents (used strictly as small highlights in GDG Spotlight) */
+  --gdg-blue: #4285F4;
+  --gdg-red: #EA4335;
+  --gdg-yellow: #FBBC05;
+  --gdg-green: #34A853;
+
+  /* Light Theme Surfaces & Text */
+  --bg-page: #F3F5FC;
+  --bg-surface: #FFFFFF;
+  --bg-surface-alt: #EAEFFA;
+  --bg-nav: rgba(243, 245, 252, 0.88);
+  --bg-dot: rgba(79, 70, 229, 0.085);
+  --bg-glow-1: rgba(79, 70, 229, 0.13);
+  --bg-glow-2: rgba(245, 158, 11, 0.11);
+
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+
+  --border-color: #E2E8F0;
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 20px 35px -10px rgba(79, 70, 229, 0.14);
+
+  /* Typography */
+  --font-heading: 'Poppins', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Radii */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-full: 9999px;
+  --container-max: 1120px;
+  --nav-height: 4.5rem;
+
+  /* Transitions */
+  --transition-fast: 180ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 280ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Dark Theme Overrides (#0F1115 background) */
+[data-theme="dark"] {
+  --color-primary: #6366F1;
+  --color-primary-hover: #818CF8;
+  --color-primary-soft: rgba(99, 102, 241, 0.16);
+  --color-secondary: #F59E0B;
+  --color-secondary-text: #FBBF24;
+  --color-secondary-soft: rgba(245, 158, 11, 0.16);
+
+  --bg-page: #0F1115;
+  --bg-surface: #161920;
+  --bg-surface-alt: #1E232D;
+  --bg-nav: rgba(15, 17, 21, 0.88);
+  --bg-dot: rgba(148, 163, 184, 0.08);
+  --bg-glow-1: rgba(99, 102, 241, 0.16);
+  --bg-glow-2: rgba(245, 158, 11, 0.09);
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+
+  --border-color: #262B36;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 35px -10px rgba(0, 0, 0, 0.55);
+}
+
+/* ---------- Base & Reset ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 1rem);
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-page);
+  background-image:
+    radial-gradient(circle at 12% 8%, var(--bg-glow-1) 0%, transparent 42%),
+    radial-gradient(circle at 88% 18%, var(--bg-glow-2) 0%, transparent 38%),
+    radial-gradient(var(--bg-dot) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
+  background-attachment: fixed;
+  color: var(--text-primary);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color var(--transition-base), color var(--transition-base);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 1000;
+  padding: 0.75rem 1.25rem;
+  background: var(--color-primary);
+  color: #FFFFFF;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* ---------- Layout Helpers ---------- */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+.section {
+  padding-block: 4.5rem;
+}
+
+.section-header {
+  margin-bottom: 2.5rem;
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.section-eyebrow::before {
+  content: '';
+  width: 1.25rem;
+  height: 2px;
+  background-color: var(--color-secondary);
+  border-radius: 2px;
+}
+
+.section-title {
+  font-size: clamp(1.75rem, 3.5vw, 2.25rem);
+  font-weight: 700;
+}
+
+.section-subtitle {
+  margin-top: 0.5rem;
+  color: var(--text-secondary);
+  max-width: 64ch;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.4rem;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  border-radius: var(--radius-sm);
+  transition: transform var(--transition-fast), background-color var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.28);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.35);
+}
+
+.btn-secondary {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1.5px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-secondary:hover {
+  border-color: var(--color-secondary);
+  color: var(--color-secondary-text);
+  transform: translateY(-2px);
+}
+
+.btn-sm {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+/* ---------- Sticky Navbar ---------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: var(--nav-height);
+  background-color: var(--bg-nav);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color var(--transition-base), border-color var(--transition-base);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.nav-links {
+  display: none;
+  align-items: center;
+  gap: 1.35rem;
+}
+
+.nav-link {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  position: relative;
+  padding-block: 0.25rem;
+  transition: color var(--transition-fast);
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background-color: var(--color-primary);
+  border-radius: 2px;
+  transition: width var(--transition-fast);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--color-primary);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+.icon-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+  transition: border-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+}
+
+.icon-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  transform: translateY(-1px);
+}
+
+.icon-sun {
+  display: none;
+}
+
+[data-theme="dark"] .icon-sun {
+  display: block;
+}
+
+[data-theme="dark"] .icon-moon {
+  display: none;
+}
+
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem 1.25rem 1.25rem;
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow-md);
+}
+
+.mobile-menu.open {
+  display: flex;
+}
+
+.mobile-menu .nav-link {
+  padding: 0.65rem 0.5rem;
+  border-radius: var(--radius-sm);
+}
+
+.mobile-menu .nav-link:hover {
+  background-color: var(--bg-surface-alt);
+}
+
+/* ---------- Hero Section ---------- */
+.hero {
+  padding-block: 3.75rem 4.25rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.38rem 0.9rem;
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+  border-radius: var(--radius-full);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  margin-bottom: 1.25rem;
+}
+
+.hero-badge-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: var(--color-secondary);
+}
+
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 5.5vw, 3.85rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.hero-greeting {
+  display: block;
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 2vw, 1.18rem);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--text-secondary);
+  margin-bottom: 0.35rem;
+}
+
+.hero-name {
+  display: inline-block;
+  color: var(--text-primary);
+  background: linear-gradient(135deg, var(--text-primary) 15%, var(--color-primary) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-tagline-wrap {
+  min-height: 2.25rem;
+  font-family: var(--font-heading);
+  font-size: clamp(1.125rem, 2.5vw, 1.45rem);
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 1.15rem;
+}
+
+.typing-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.15em;
+  background-color: var(--color-secondary);
+  vertical-align: -0.15em;
+  margin-left: 2px;
+  animation: blink 0.9s infinite;
+}
+
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.hero-description {
+  color: var(--text-secondary);
+  max-width: 58ch;
+  margin-bottom: 2rem;
+  font-size: 1.02rem;
+}
+
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+/* ---------- About Section ---------- */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.about-text p + p {
+  margin-top: 1rem;
+}
+
+.about-text p {
+  color: var(--text-secondary);
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.stat-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-md);
+}
+
+.stat-value {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-top: 0.2rem;
+}
+
+/* ---------- Skills Section ---------- */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.skill-group {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.skill-group:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(79, 70, 229, 0.35);
+}
+
+.skill-group-title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.skill-group-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.skill-group-icon.amber {
+  background-color: var(--color-secondary-soft);
+  color: var(--color-secondary-text);
+}
+
+.skill-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.skill-chip {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 0.42rem 0.85rem;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-surface-alt);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+}
+
+.skill-chip:hover {
+  background-color: var(--color-primary-soft);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+/* ---------- Projects Section ---------- */
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(79, 70, 229, 0.35);
+}
+
+.project-media {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background-color: var(--bg-surface-alt);
+}
+
+.project-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 420ms ease;
+}
+
+.project-card:hover .project-media img {
+  transform: scale(1.04);
+}
+
+.project-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.5rem;
+}
+
+.project-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.55rem;
+}
+
+.project-desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 1.15rem;
+  flex: 1;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.35rem;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* ---------- Leadership Timeline ---------- */
+.timeline {
+  position: relative;
+  padding-left: 1.75rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0.45rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--color-primary), var(--color-secondary));
+  border-radius: 2px;
+}
+
+.timeline-item {
+  position: relative;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.timeline-item:hover {
+  transform: translateX(4px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-md);
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -1.68rem;
+  top: 1.55rem;
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  border: 3px solid var(--bg-page);
+  box-shadow: 0 0 0 2px var(--color-primary);
+}
+
+.timeline-item:nth-child(even) .timeline-dot {
+  background-color: var(--color-secondary);
+  box-shadow: 0 0 0 2px var(--color-secondary);
+}
+
+.timeline-meta {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--color-secondary-text);
+  margin-bottom: 0.3rem;
+}
+
+.timeline-role {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.timeline-org {
+  font-weight: 500;
+  color: var(--color-primary);
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+
+.timeline-bullets {
+  display: grid;
+  gap: 0.45rem;
+  padding-left: 1.15rem;
+  list-style: disc;
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+}
+
+/* ---------- GDG Spotlight Section (Visually Distinct) ---------- */
+.gdg-spotlight {
+  position: relative;
+  background-color: var(--bg-surface-alt);
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* Subtle Google 4-color top accent bar */
+.gdg-color-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  height: 4px;
+  width: 96px;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.gdg-color-bar span:nth-child(1) { background-color: var(--gdg-blue); }
+.gdg-color-bar span:nth-child(2) { background-color: var(--gdg-red); }
+.gdg-color-bar span:nth-child(3) { background-color: var(--gdg-yellow); }
+.gdg-color-bar span:nth-child(4) { background-color: var(--gdg-green); }
+
+.gdg-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.gdg-stat-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.gdg-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.gdg-stat-value {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.gdg-stat-label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-top: 0.2rem;
+}
+
+.gdg-stat-card.placeholder-card {
+  border-style: solid;
+}
+
+.gdg-events-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.gdg-event-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.15rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.gdg-event-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.gdg-event-icon {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+}
+
+.gdg-accent-blue { background-color: rgba(66, 133, 244, 0.14); color: var(--gdg-blue); }
+.gdg-accent-red { background-color: rgba(234, 67, 53, 0.14); color: var(--gdg-red); }
+.gdg-accent-yellow { background-color: rgba(251, 188, 5, 0.18); color: #B45309; }
+.gdg-accent-green { background-color: rgba(52, 168, 83, 0.14); color: var(--gdg-green); }
+
+[data-theme="dark"] .gdg-accent-yellow { color: var(--gdg-yellow); }
+
+.gdg-event-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.gdg-event-desc {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.gdg-bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.gdg-role-card,
+.gdg-gallery-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.gdg-role-list {
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 0.85rem;
+}
+
+.gdg-role-item {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface-alt);
+  border: 1px solid var(--border-color);
+}
+
+.gdg-gallery-strip {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+}
+
+.gallery-slot {
+  aspect-ratio: 16 / 10;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 0.75rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface-alt);
+  border: 1px solid var(--border-color);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.gdg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+/* ---------- Certifications ---------- */
+.certs-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.cert-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.35rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.cert-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-secondary);
+  box-shadow: var(--shadow-md);
+}
+
+.cert-icon {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-secondary-soft);
+  color: var(--color-secondary-text);
+}
+
+.cert-title {
+  font-size: 1.02rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.cert-issuer {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.cert-tag {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-primary);
+}
+
+/* ---------- Contact Section ---------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.contact-card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.contact-card-left {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  min-width: 0;
+}
+
+.contact-icon {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.contact-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.contact-value {
+  font-weight: 500;
+  font-size: 0.92rem;
+  word-break: break-word;
+}
+
+.contact-form {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  gap: 1.15rem;
+}
+
+.form-group {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.form-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.72rem 0.95rem;
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-soft);
+}
+
+textarea.form-input {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-status {
+  font-size: 0.9rem;
+  font-weight: 500;
+  min-height: 1.25rem;
+}
+
+.form-status.success {
+  color: #16A34A;
+}
+
+[data-theme="dark"] .form-status.success {
+  color: #4ADE80;
+}
+
+.form-status.error {
+  color: #DC2626;
+}
+
+[data-theme="dark"] .form-status.error {
+  color: #F87171;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  border-top: 1px solid var(--border-color);
+  padding-block: 2rem;
+  background-color: var(--bg-surface);
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: center;
+}
+
+.footer-copy {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.footer-social-link {
+  display: inline-grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  transition: color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.footer-social-link:hover {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+/* ---------- Resume Modal ---------- */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: none;
+  place-items: center;
+  padding: 1.25rem;
+  background-color: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(4px);
+}
+
+.modal-backdrop.open {
+  display: grid;
+}
+
+.modal-dialog {
+  width: min(600px, 100%);
+  max-height: 870px;
+  overflow-y: auto;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.modal-section {
+  margin-bottom: 1.15rem;
+}
+
+.modal-section h4 {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-primary);
+  margin-bottom: 0.35rem;
+}
+
+.modal-section p,
+.modal-section li {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+/* ---------- Scroll Fade-In Animations ---------- */
+.reveal {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 550ms ease, transform 550ms ease;
+}
+
+.reveal.animate-pending {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .typing-cursor {
+    animation: none;
+  }
+}
+
+/* ---------- Responsive Breakpoints (Mobile-First) ---------- */
+@media (min-width: 640px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gdg-stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gdg-events-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gdg-gallery-strip {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .certs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-inner {
+    flex-direction: row;
+    text-align: left;
+  }
+}
+
+@media (min-width: 768px) {
+  .nav-links {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .mobile-menu.open {
+    display: none;
+  }
+
+  .hero {
+    padding-block: 5rem 5.5rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    max-width: 760px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 3rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gdg-bottom-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .skills-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .gdg-stats-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .gdg-events-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .certs-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+</style>
+</head>
+<body>
+  <!-- Accessible Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== Sticky Navbar ==================== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#leadership">Leadership</a></li>
+          <li><a class="nav-link" href="#gdg-spotlight">GDG Spotlight</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Dark Mode Toggle -->
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="mobile-menu" role="region" aria-label="Mobile Navigation">
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#leadership">Leadership</a>
+      <a class="nav-link" href="#gdg-spotlight">GDG Spotlight</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== Hero Section ==================== -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            <span>B.E. Computer Science &amp; Engineering · Chennai · Class of 2029</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-greeting">Hello, I&#39;m</span>
+            <span class="hero-name">Poojasri B</span>
+          </h1>
+
+          <p class="hero-tagline-wrap" aria-live="polite">
+            <span id="typing-text">CSE student building clean web apps and campus developer communities.</span><span class="typing-cursor" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-description">
+            B.E. Computer Science and Engineering undergraduate at Rajalakshmi Engineering College,
+            Chennai (CGPA 8.97). Passionate about responsive web development, structured problem
+            solving, and organizing technical events with Google Developer Groups on Campus REC.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <!-- REPLACE: Link directly to your hosted resume PDF if desired, or keep the interactive summary modal -->
+            <button id="resume-btn" type="button" class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== About Section ==================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Curious builder, grounded in fundamentals</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I&#39;m Poojasri B, a B.E. Computer Science and Engineering student at
+              <strong>Rajalakshmi Engineering College, Chennai</strong> (graduating 2029),
+              maintaining a <strong>8.97 CGPA</strong> while exploring how software solves everyday
+              problems.
+            </p>
+            <p>
+              My technical toolkit spans core programming in Java and C, relational databases with
+              SQL, and responsive front-end development with HTML, CSS, and JavaScript. Beyond
+              academics, I help plan and coordinate campus tech events as an Event Associate at
+              <strong>GDG on Campus REC</strong> and support outreach for the
+              <strong>Institution&#39;s Innovation Council (IIC) REC</strong>.
+            </p>
+          </div>
+
+          <div class="about-stats reveal">
+            <div class="stat-card">
+              <div class="stat-value">8.97</div>
+              <div class="stat-label">Current CGPA</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">2029</div>
+              <div class="stat-label">B.E. CSE Graduation</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">REC</div>
+              <div class="stat-label">Chennai, India</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">2 Roles</div>
+              <div class="stat-label">GDG &amp; IIC Leadership</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Skills Section ==================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Skills</span>
+          <h2 class="section-title">Technical stack &amp; strengths</h2>
+          <p class="section-subtitle">
+            Programming fundamentals, web technologies, relational databases, and community leadership skills.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming -->
+          <article class="skill-group reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-group-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <span>Programming</span>
+            </h3>
+            <ul class="skill-chips">
+              <li class="skill-chip">Java</li>
+              <li class="skill-chip">C</li>
+            </ul>
+          </article>
+
+          <!-- Web -->
+          <article class="skill-group reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-group-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </span>
+              <span>Web</span>
+            </h3>
+            <ul class="skill-chips">
+              <li class="skill-chip">HTML</li>
+              <li class="skill-chip">CSS</li>
+              <li class="skill-chip">JavaScript</li>
+            </ul>
+          </article>
+
+          <!-- Database -->
+          <article class="skill-group reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-group-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </span>
+              <span>Database</span>
+            </h3>
+            <ul class="skill-chips">
+              <li class="skill-chip">SQL</li>
+            </ul>
+          </article>
+
+          <!-- Soft Skills -->
+          <article class="skill-group reveal">
+            <h3 class="skill-group-title">
+              <span class="skill-group-icon amber" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </span>
+              <span>Soft Skills</span>
+            </h3>
+            <ul class="skill-chips">
+              <li class="skill-chip">Event Planning</li>
+              <li class="skill-chip">Team Coordination</li>
+              <li class="skill-chip">Public Speaking</li>
+              <li class="skill-chip">Student Outreach</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Projects Section ==================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Projects</span>
+          <h2 class="section-title">Featured Work</h2>
+          <p class="section-subtitle">
+            Practical applications designed with clean interfaces and real-world workflows.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Furniture Hub -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <!-- REPLACE: Swap with your Furniture Hub screenshot if desired -->
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3UQw1bSXCzJIUn9A_mReaNEmRl7N5k18mHfwxke_Z48DnaqCRNdfQX9lQOkn1TsfH15eVnQKAqWvDwaiqwu-QpuVLNmIYqZngG0kkcmIaVxRqdNUUFcat1u0vASv8eLPOOeediC5m8_rrh2Nu6Nh-C7TckkvzeeMu7QyMSdVTpkekO9SbDkbGaARiGy7QLPTtSiXRbgsECtTakd__5hginSOHQLZEF46nbS2yDjgGw9vuVyKTuTCz" alt="Furniture Hub e-commerce website presenting modern living room furniture" width="640" height="360">
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Furniture Hub</h3>
+              <p class="project-desc">
+                An e-commerce website presenting curated furniture products and supporting a smooth,
+                responsive online shopping experience.
+              </p>
+              <ul class="project-tags" aria-label="Technologies used">
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+                <li class="tag">JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <!-- REPLACE: Add Furniture Hub GitHub repository URL -->
+                <a href="https://github.com/pooja250701520" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  <span>GitHub</span>
+                </a>
+                <!-- REPLACE: Add Furniture Hub Live Demo URL -->
+                <a href="https://github.com/pooja250701520" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span>Live</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: FIXIT -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <!-- REPLACE: Swap with your FIXIT app screenshot if desired -->
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4btABL8haiLUQ8gTcWpQL6WhiIIY53qwax0jHSHHyDibuQm-53Sz57brIs20j7rWc7wllhuV1C7SLyQtDoxTb3UP5PfPveEWSCNhtFUyaYSMl27IUAAET9NyRnDFZnx_khffZQNYslvqYkVm8RI4jORf1u_41pZGhkwnaEBNfT0TnYrULJQzsjkcGquIxo5CRWdt9I3LSb0vpU3apxPiasBh0TG1hjlIDHF52niGVbj-Liw" alt="FIXIT vehicle service reminder and automatic payment deduction platform" width="640" height="360">
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">FIXIT</h3>
+              <p class="project-desc">
+                A vehicle service reminder platform with automatic payment deduction, helping users
+                track scheduled servicing and related payments effortlessly.
+              </p>
+              <ul class="project-tags" aria-label="Technologies used">
+                <li class="tag">Java</li>
+                <li class="tag">SQL</li>
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+                <li class="tag">JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <!-- REPLACE: Add FIXIT GitHub repository URL -->
+                <a href="https://github.com/pooja250701520" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  <span>GitHub</span>
+                </a>
+                <!-- REPLACE: Add FIXIT Live Demo URL -->
+                <a href="https://github.com/pooja250701520" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span>Live</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Leadership & Experience Timeline ==================== -->
+    <section id="leadership" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Leadership &amp; Experience</span>
+          <h2 class="section-title">Campus Roles &amp; Impact</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-meta">Google Developer Groups on Campus · REC</div>
+            <h3 class="timeline-role">Event Associate</h3>
+            <div class="timeline-org">Google Developer Groups on Campus, Rajalakshmi Engineering College</div>
+            <ul class="timeline-bullets">
+              <li>Help plan and coordinate technical events for REC&#39;s largest tech community.</li>
+              <li>Support registrations, on-ground coordination and student engagement for workshops and speaker sessions.</li>
+              <li>Work with a team of leads and associates on hands-on sessions across AI, cloud and IoT.</li>
+            </ul>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-meta">Institution&#39;s Innovation Council · REC</div>
+            <h3 class="timeline-role">Public Relations</h3>
+            <div class="timeline-org">Institution&#39;s Innovation Council, Rajalakshmi Engineering College</div>
+            <ul class="timeline-bullets">
+              <li>Support event promotion, communication, outreach and student engagement.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== GDG Spotlight Section ==================== -->
+    <section id="gdg-spotlight" class="section gdg-spotlight">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="gdg-color-bar" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <span class="section-eyebrow">Community Spotlight</span>
+          <h2 class="section-title">Life at GDG on Campus REC</h2>
+          <p class="section-subtitle">
+            GDG on Campus REC is a student-led chapter of Google Developer Groups and the largest
+            technical club at Rajalakshmi Engineering College, with 770+ members. It runs
+            workshops, speaker sessions and study jams on AI, cloud, IoT and more. Formerly known as
+            GDSC REC.
+          </p>
+        </div>
+
+        <!-- Animated Stats Row -->
+        <div class="gdg-stats-grid reveal">
+          <div class="gdg-stat-card">
+            <div class="gdg-stat-value" data-count-target="770" data-count-suffix="+">770+</div>
+            <div class="gdg-stat-label">Members</div>
+          </div>
+          <div class="gdg-stat-card">
+            <div class="gdg-stat-value" data-count-target="8" data-count-suffix="+">8+</div>
+            <div class="gdg-stat-label">Event types</div>
+          </div>
+          <div class="gdg-stat-card">
+            <div class="gdg-stat-value" data-count-target="3" data-count-suffix="+">3+</div>
+            <div class="gdg-stat-label">Tech domains (AI, Cloud, IoT)</div>
+          </div>
+          <!-- REPLACE: Update [X] with the number of events you helped organize -->
+          <div class="gdg-stat-card placeholder-card">
+            <div class="gdg-stat-value">[X]</div>
+            <div class="gdg-stat-label">Events I helped organize</div>
+          </div>
+          <!-- REPLACE: Update [X] with the number of participants reached -->
+          <div class="gdg-stat-card placeholder-card">
+            <div class="gdg-stat-value">[X]</div>
+            <div class="gdg-stat-label">Participants reached</div>
+          </div>
+        </div>
+
+        <!-- Event Cards Grid -->
+        <div class="gdg-events-grid">
+          <article class="gdg-event-card reveal">
+            <span class="gdg-event-icon gdg-accent-blue" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </span>
+            <div>
+              <h3 class="gdg-event-title">Elysium</h3>
+              <p class="gdg-event-desc">Inauguration of GDG on Campus REC.</p>
+            </div>
+          </article>
+
+          <article class="gdg-event-card reveal">
+            <span class="gdg-event-icon gdg-accent-red" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path><path d="M16 14a4 4 0 0 1 4 4v2H4v-2a4 4 0 0 1 4-4"></path></svg>
+            </span>
+            <div>
+              <h3 class="gdg-event-title">Build with AI</h3>
+              <p class="gdg-event-desc">Generative AI Study Jam Cohort (Oct 24–28, 2024).</p>
+            </div>
+          </article>
+
+          <article class="gdg-event-card reveal">
+            <span class="gdg-event-icon gdg-accent-yellow" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </span>
+            <div>
+              <h3 class="gdg-event-title">Vertex AI &amp; GenAI App Workshop</h3>
+              <p class="gdg-event-desc">Hands-on app building with Gemini, Python SDK, and Streamlit.</p>
+            </div>
+          </article>
+
+          <article class="gdg-event-card reveal">
+            <span class="gdg-event-icon gdg-accent-green" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect></svg>
+            </span>
+            <div>
+              <h3 class="gdg-event-title">Future of Things</h3>
+              <p class="gdg-event-desc">IoT Workshop exploring connected hardware &amp; sensors.</p>
+            </div>
+          </article>
+
+          <article class="gdg-event-card reveal">
+            <span class="gdg-event-icon gdg-accent-blue" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"></path><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </span>
+            <div>
+              <h3 class="gdg-event-title">Flight Club</h3>
+              <p class="gdg-event-desc">Beginner Drone Workshop.</p>
+            </div>
+          </article>
+
+          <article class="gdg-event-card reveal">
+            <span class="gdg-event-icon gdg-accent-red" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line></svg>
+            </span>
+            <div>
+              <h3 class="gdg-event-title">Break the Mold Ep. 1</h3>
+              <p class="gdg-event-desc">Tech talk by Women Techmakers REC.</p>
+            </div>
+          </article>
+
+          <article class="gdg-event-card reveal">
+            <span class="gdg-event-icon gdg-accent-yellow" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+            </span>
+            <div>
+              <h3 class="gdg-event-title">AI Engineering &amp; Vibe Coding</h3>
+              <p class="gdg-event-desc">Collaborative session hosted with CodeSapiens.</p>
+            </div>
+          </article>
+
+          <article class="gdg-event-card reveal">
+            <span class="gdg-event-icon gdg-accent-green" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            </span>
+            <div>
+              <h3 class="gdg-event-title">TechFluence</h3>
+              <p class="gdg-event-desc">Technical content creation competition.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- My Role & Photo Gallery Placeholders -->
+        <div class="gdg-bottom-grid reveal">
+          <div class="gdg-role-card">
+            <h3>My Role at GDG on Campus REC</h3>
+            <div class="gdg-role-list">
+              <!-- REPLACE: Fill in the specific GDG events you worked on -->
+              <div class="gdg-role-item">
+                <strong>Events I worked on:</strong> [Placeholder — add event names here]
+              </div>
+              <!-- REPLACE: Fill in what you handled (registrations, logistics, outreach, etc.) -->
+              <div class="gdg-role-item">
+                <strong>What I handled:</strong> [Placeholder — add your responsibilities here]
+              </div>
+              <!-- REPLACE: Fill in your measurable impact -->
+              <div class="gdg-role-item">
+                <strong>My impact:</strong> [Placeholder — add outcomes or participant impact here]
+              </div>
+            </div>
+          </div>
+
+          <div class="gdg-gallery-card">
+            <h3>Event Photo Gallery</h3>
+            <p class="gdg-event-desc">Snapshots from workshops, study jams, and campus sessions.</p>
+            <!-- REPLACE: Replace these 4 placeholder slots with <img> tags pointing to your event photos -->
+            <div class="gdg-gallery-strip">
+              <div class="gallery-slot">Photo 1<br>[Add image]</div>
+              <div class="gallery-slot">Photo 2<br>[Add image]</div>
+              <div class="gallery-slot">Photo 3<br>[Add image]</div>
+              <div class="gallery-slot">Photo 4<br>[Add image]</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter & Instagram Links -->
+        <div class="gdg-actions reveal">
+          <a href="https://gdg.community.dev/gdg-on-campus-rajalakshmi-engineering-college-chennai-india/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <span>GDG on Campus REC Chapter Page</span>
+          </a>
+          <a href="https://www.instagram.com/gdgrec/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span>Instagram @gdgrec</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Contact Section ==================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Let&#39;s connect</h2>
+          <p class="section-subtitle">
+            Open to internships, student collaborations, and developer community conversations.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <!-- Email -->
+            <div class="contact-card">
+              <div class="contact-card-left">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">Email</div>
+                  <a href="mailto:poojasri.2025.cse@rajalakshmi.edu.in" class="contact-value">
+                    poojasri.2025.cse@rajalakshmi.edu.in
+                  </a>
+                </div>
+              </div>
+              <button id="copy-email-btn" type="button" class="btn btn-secondary btn-sm">Copy</button>
+            </div>
+
+            <!-- Phone -->
+            <a href="tel:9442466350" class="contact-card">
+              <div class="contact-card-left">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">Phone</div>
+                  <div class="contact-value">9442466350</div>
+                </div>
+              </div>
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/poojasri-b" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div class="contact-card-left">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">LinkedIn</div>
+                  <div class="contact-value">linkedin.com/in/poojasri-b</div>
+                </div>
+              </div>
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/pooja250701520" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <div class="contact-card-left">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                </span>
+                <div>
+                  <div class="contact-label">GitHub</div>
+                  <div class="contact-value">github.com/pooja250701520</div>
+                </div>
+              </div>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <!-- Contact Form -->
+          <form id="contact-form" class="contact-form reveal" novalidate>
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Name</label>
+              <input id="contact-name" name="name" type="text" class="form-input" placeholder="Your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email" class="form-label">Email</label>
+              <input id="contact-email" name="email" type="email" class="form-input" placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Message</label>
+              <textarea id="contact-message" name="message" class="form-input" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== Footer with Social Icons ==================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        © 2026 Poojasri B · Rajalakshmi Engineering College, Chennai.
+      </p>
+      <div class="footer-socials" aria-label="Social Links">
+        <a href="mailto:poojasri.2025.cse@rajalakshmi.edu.in" class="footer-social-link" aria-label="Email Poojasri B">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/poojasri-b" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn profile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+        </a>
+        <a href="https://github.com/pooja250701520" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="GitHub profile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/gdgrec/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="GDG REC Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== Resume Summary Modal ==================== -->
+  <div id="resume-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h3 id="resume-modal-title">Poojasri B — Resume Summary</h3>
+          <p class="cert-issuer">B.E. Computer Science &amp; Engineering · Rajalakshmi Engineering College, Chennai</p>
+        </div>
+        <button id="close-resume-modal" type="button" class="icon-btn" aria-label="Close resume summary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-section">
+        <h4>Education</h4>
+        <p>B.E. Computer Science &amp; Engineering, Rajalakshmi Engineering College, Chennai (Graduating 2029) · CGPA: 8.97</p>
+      </div>
+
+      <div class="modal-section">
+        <h4>Skills</h4>
+        <p>Programming: Java, C · Web: HTML, CSS, JavaScript · Database: SQL · Soft Skills: Event planning, team coordination, public speaking, student outreach</p>
+      </div>
+
+      <div class="modal-section">
+        <h4>Projects</h4>
+        <ul>
+          <li><strong>Furniture Hub:</strong> E-commerce website presenting furniture products and online shopping workflows.</li>
+          <li><strong>FIXIT:</strong> Vehicle service reminder with automatic payment deduction.</li>
+        </ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>Leadership</h4>
+        <ul>
+          <li>Event Associate — Google Developer Groups on Campus, REC</li>
+          <li>Public Relations — Institution&#39;s Innovation Council, REC</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script>/* ==========================================================================
+   Poojasri B — Portfolio Interactions & Accessibility Script
+   Features: Dark Mode Toggle, Mobile Nav, Typing Tagline, Scroll Reveal,
+             Animated Stat Counters, Active Nav Tracking, Resume Modal,
+             Copy Email Helper, Contact Form Validation
+   ========================================================================== */
+
+document.addEventListener('DOMContentLoaded', () => {
+  /* ---------- 1. Dark Mode Toggle (#0F1115 dark background) ---------- */
+  const themeToggle = document.getElementById('theme-toggle');
+  const rootEl = document.documentElement;
+
+  const applyTheme = (theme) => {
+    rootEl.setAttribute('data-theme', theme);
+    localStorage.setItem('portfolio-theme', theme);
+    if (themeToggle) {
+      themeToggle.setAttribute('aria-pressed', String(theme === 'dark'));
+      themeToggle.setAttribute(
+        'aria-label',
+        theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'
+      );
+    }
+  };
+
+  const savedTheme = localStorage.getItem('portfolio-theme');
+  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  applyTheme(savedTheme || (prefersDark ? 'dark' : 'light'));
+
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const current = rootEl.getAttribute('data-theme');
+      applyTheme(current === 'dark' ? 'light' : 'dark');
+    });
+  }
+
+  /* ---------- 2. Mobile Navigation Drawer ---------- */
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  const closeMobileMenu = () => {
+    if (!mobileMenu || !menuToggle) return;
+    mobileMenu.classList.remove('open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+  };
+
+  if (menuToggle && mobileMenu) {
+    menuToggle.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeMobileMenu();
+        closeResumeModal();
+      }
+    });
+  }
+
+  /* ---------- 3. Hero Typing-Effect Tagline ---------- */
+  const typingEl = document.getElementById('typing-text');
+  const phrases = [
+    'CSE student building clean web apps and campus developer communities.',
+    'Turning everyday problems into responsive software & Java/SQL systems.',
+    'Event Associate at GDG on Campus REC & PR at IIC REC.'
+  ];
+
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (typingEl) {
+    if (reducedMotion) {
+      typingEl.textContent = phrases[0];
+    } else {
+      let phraseIndex = 0;
+      let charIndex = 0;
+      let isDeleting = false;
+
+      const typeLoop = () => {
+        const currentPhrase = phrases[phraseIndex];
+        if (!isDeleting) {
+          charIndex += 1;
+          typingEl.textContent = currentPhrase.slice(0, charIndex);
+          if (charIndex === currentPhrase.length) {
+            isDeleting = true;
+            setTimeout(typeLoop, 1800);
+            return;
+          }
+          setTimeout(typeLoop, 50);
+        } else {
+          charIndex -= 1;
+          typingEl.textContent = currentPhrase.slice(0, charIndex);
+          if (charIndex === 0) {
+            isDeleting = false;
+            phraseIndex = (phraseIndex + 1) % phrases.length;
+            setTimeout(typeLoop, 350);
+            return;
+          }
+          setTimeout(typeLoop, 28);
+        }
+      };
+
+      typeLoop();
+    }
+  }
+
+  /* ---------- 4. Scroll Fade-In Animations (IntersectionObserver) ---------- */
+  const revealItems = document.querySelectorAll('.reveal');
+
+  if ('IntersectionObserver' in window && !reducedMotion) {
+    let hasScrolled = false;
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (hasScrolled) return;
+        hasScrolled = true;
+        revealItems.forEach((item) => {
+          const rect = item.getBoundingClientRect();
+          if (rect.top > window.innerHeight) {
+            item.classList.add('animate-pending');
+          }
+        });
+      },
+      { once: true, passive: true }
+    );
+
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.remove('animate-pending');
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }
+    );
+
+    revealItems.forEach((item) => revealObserver.observe(item));
+  } else {
+    revealItems.forEach((item) => item.classList.add('visible'));
+  }
+
+  /* ---------- 5. Animated Counters for GDG Spotlight Stats ---------- */
+  const counters = document.querySelectorAll('[data-count-target]');
+
+  const animateCounter = (el) => {
+    const target = Number(el.getAttribute('data-count-target'));
+    const suffix = el.getAttribute('data-count-suffix') || '';
+    if (Number.isNaN(target)) return;
+
+    if (reducedMotion) {
+      el.textContent = `${target}${suffix}`;
+      return;
+    }
+
+    const duration = 1100;
+    const startTime = performance.now();
+
+    const step = (now) => {
+      const progress = Math.min((now - startTime) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const current = Math.round(eased * target);
+      el.textContent = `${current}${suffix}`;
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      }
+    };
+
+    requestAnimationFrame(step);
+  };
+
+  if ('IntersectionObserver' in window && counters.length) {
+    const counterObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.3 }
+    );
+
+    counters.forEach((counter) => counterObserver.observe(counter));
+  } else {
+    counters.forEach((counter) => {
+      const target = counter.getAttribute('data-count-target');
+      const suffix = counter.getAttribute('data-count-suffix') || '';
+      counter.textContent = `${target}${suffix}`;
+    });
+  }
+
+  /* ---------- 6. Active Navigation Link on Scroll ---------- */
+  const sections = document.querySelectorAll('main section[id]');
+  const navLinks = document.querySelectorAll('.nav-links .nav-link');
+
+  if ('IntersectionObserver' in window && navLinks.length) {
+    const navObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute('id');
+            navLinks.forEach((link) => {
+              link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+            });
+          }
+        });
+      },
+      { rootMargin: '-38% 0px -55% 0px' }
+    );
+
+    sections.forEach((sec) => navObserver.observe(sec));
+  }
+
+  /* ---------- 7. Resume Summary Modal ---------- */
+  const resumeBtn = document.getElementById('resume-btn');
+  const resumeModal = document.getElementById('resume-modal');
+  const closeModalBtn = document.getElementById('close-resume-modal');
+
+  function closeResumeModal() {
+    if (!resumeModal) return;
+    resumeModal.classList.remove('open');
+    resumeModal.setAttribute('aria-hidden', 'true');
+  }
+
+  if (resumeBtn && resumeModal) {
+    resumeBtn.addEventListener('click', () => {
+      resumeModal.classList.add('open');
+      resumeModal.setAttribute('aria-hidden', 'false');
+      if (closeModalBtn) closeModalBtn.focus();
+    });
+
+    if (closeModalBtn) {
+      closeModalBtn.addEventListener('click', closeResumeModal);
+    }
+
+    resumeModal.addEventListener('click', (e) => {
+      if (e.target === resumeModal) {
+        closeResumeModal();
+      }
+    });
+  }
+
+  /* ---------- 8. Copy Email Helper ---------- */
+  const copyEmailBtn = document.getElementById('copy-email-btn');
+  if (copyEmailBtn) {
+    copyEmailBtn.addEventListener('click', async () => {
+      const email = 'poojasri.2025.cse@rajalakshmi.edu.in';
+      try {
+        await navigator.clipboard.writeText(email);
+        const originalText = copyEmailBtn.textContent;
+        copyEmailBtn.textContent = 'Copied!';
+        setTimeout(() => {
+          copyEmailBtn.textContent = originalText;
+        }, 1800);
+      } catch {
+        // Fallback if clipboard is restricted
+      }
+    });
+  }
+
+  /* ---------- 9. Contact Form Validation & Feedback ---------- */
+  const contactForm = document.getElementById('contact-form');
+  const formStatus = document.getElementById('form-status');
+
+  if (contactForm && formStatus) {
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const name = contactForm.querySelector('#contact-name').value.trim();
+      const email = contactForm.querySelector('#contact-email').value.trim();
+      const message = contactForm.querySelector('#contact-message').value.trim();
+
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      if (!name || !emailPattern.test(email) || message.length < 10) {
+        formStatus.textContent =
+          'Please enter your name, a valid email address, and a message (at least 10 characters).';
+        formStatus.className = 'form-status error';
+        return;
+      }
+
+      formStatus.textContent = `Thanks, ${name}! Your message has been prepared for Poojasri B.`;
+      formStatus.className = 'form-status success';
+      contactForm.reset();
+    });
+  }
+});
+</script>
+
+
+</body></html>
